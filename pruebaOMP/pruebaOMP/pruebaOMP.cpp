@@ -13,11 +13,8 @@ using namespace std;
 int main()
 {
     int pedazos = 100;
-
     mt19937 gen(12345); 
     uniform_real_distribution<float> dist(0.0f, 100.0f);
-
-    
     float a[N], b[N], c[N];
     int i;
 

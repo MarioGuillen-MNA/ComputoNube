@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="pruebaOMP/pruebaOMP.vcxproj" Id="96f058d2-dc35-4b4a-8413-9b84fe0ef92f" />
+</Solution>
